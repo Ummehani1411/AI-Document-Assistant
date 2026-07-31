@@ -2,6 +2,9 @@
 
 An AI-powered document chatbot that lets you upload PDF, DOCX, and TXT files and interact with them using Google Gemini AI. Ask questions, generate summaries, and get useful insights from your documents instantly.
 
+<img width="1341" height="637" alt="Screenshot 2026-07-31 130331" src="https://github.com/user-attachments/assets/fda30ebb-e51c-4ae9-ac3d-fd59207e2aa9" />
+
+
 ✨ Features
 📄 Upload PDF, DOCX, and TXT documents
 💬 Chat with your documents using AI
